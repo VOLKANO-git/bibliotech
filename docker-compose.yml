@@ -1,0 +1,14 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: bibliotech-db
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: bibliotech
+    ports:
+      - "3306:3306"
+    volumes:
+      - bibliotech_data:/var/lib/mysql
+
+volumes:
+  bibliotech_data:
