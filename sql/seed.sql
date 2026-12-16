@@ -22,3 +22,27 @@ INSERT INTO categorie (id, libelle, description) VALUES
 (5, 'Sciences',        'Vulgarisation scientifique'),
 (6, 'Jeunesse',        'Livres pour enfants et adolescents'),
 (7, 'Informatique',    'Programmation et algorithmique');
+
+INSERT INTO ouvrage (id, titre, auteur, isbn, annee_publication, nb_exemplaires) VALUES
+(1,  'L''Étranger',                               'Albert Camus',             '978-2-07-036002-4',  1942, 3),
+(2,  'Le Petit Prince',                           'Antoine de Saint-Exupéry', '978-2-07-040850-4',  1943, 2),
+(3,  'Les Misérables',                            'Victor Hugo',              '978-2-253-09681-6',  1862, 1),
+(4,  'Dune',                                      'Frank Herbert',            '978-2-266-32001-1',  1965, 2),
+(5,  '1984',                                      'George Orwell',            '978-2-07-036822-8',  1949, 2),
+(6,  'Le Nom de la rose',                         'Umberto Eco',              '978-2-253-03328-6',  1980, 1),
+(7,  'Sapiens',                                   'Yuval Noah Harari',        '978-2-226-25701-7',  2011, 2),
+(8,  'Une brève histoire du temps',               'Stephen Hawking',          '978-2-08-081292-9',  1988, 1),
+(9,  'Clean Code',                                'Robert C. Martin',         '978-0-13-235088-4',  2008, 2),
+(10, 'Le Seigneur des anneaux',                   'J.R.R. Tolkien',           '978-2-26-607771-1',  1954, 1),
+(11, 'Harry Potter à l''école des sorciers',      'J.K. Rowling',             '978-2-07-054120-3',  1997, 3),
+(12, 'Le Crime de l''Orient-Express',             'Agatha Christie',          '978-2-253-00632-7',  1934, 1),
+(13, 'Les Fourmis',                               'Bernard Werber',           '978-2-253-06104-3',  1991, 1),
+(14, 'La Peste',                                  'Albert Camus',             '978-2-07-036042-0',  1947, 2),
+(15, 'Fondation',                                 'Isaac Asimov',             '978-2-07-041572-4',  1951, 1),
+(16, 'L''Alchimiste',                             'Paulo Coelho',             '978-2-290-34111-6',  1988, 2),
+(17, 'Introduction to Algorithms',                'Thomas H. Cormen',         '978-0-262-04630-5',  1990, 1),
+(18, 'Le Pain nu',                                'Mohamed Choukri',          '978-2-7071-4115-9',  1973, 1),
+(19, 'Astérix le Gaulois',                        'René Goscinny',            '978-2-01-210001-6',  1961, 2),
+(20, 'Cosmos',                                    'Carl Sagan',               '978-2-02-043301-5',  1980, 1),
+(21, 'Les hommes qui n''aimaient pas les femmes', 'Stieg Larsson',            '978-2-7427-7001-8',  2005, 1),
+(22, 'Python Crash Course',                       'Eric Matthes',             '978-1-59327-928-8',  2015, 2);
