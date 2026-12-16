@@ -13,3 +13,12 @@ INSERT INTO adherent (id, nom, prenom, email, telephone, date_inscription, statu
 (10, 'Tazi',      'Mehdi',   'mehdi.tazi@example.com',      '0690123456', '2026-07-15', 'actif'),
 (11, 'Lefèvre',   'Sophie',  'sophie.lefevre@example.com',  '0601234567', '2026-08-22', 'suspendu'),
 (12, 'Idrissi',   'Hamza',   'hamza.idrissi@example.com',   '0611223344', '2026-11-30', 'actif');
+
+INSERT INTO categorie (id, libelle, description) VALUES
+(1, 'Roman',           'Fiction littéraire, classique et contemporaine'),
+(2, 'Policier',        'Enquêtes, thrillers et romans noirs'),
+(3, 'Science-fiction', 'Futurs possibles, espace et technologie imaginée'),
+(4, 'Histoire',        'Ouvrages historiques et récits du passé'),
+(5, 'Sciences',        'Vulgarisation scientifique'),
+(6, 'Jeunesse',        'Livres pour enfants et adolescents'),
+(7, 'Informatique',    'Programmation et algorithmique');
