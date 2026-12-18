@@ -22,7 +22,7 @@ FROM pret
 INNER JOIN adherent ON pret.adherent_id = adherent.id
 INNER JOIN ouvrage ON pret.ouvrage_id = ouvrage.id
 WHERE pret.date_retour_reelle IS NULL
-  AND pret.date_retour_prevue < CURDATE()
+  AND pret.date_retour_prevue < CURRENT DATE()
 ORDER BY pret.date_retour_prevue;
 
 SELECT ouvrage.titre, ouvrage.auteur
